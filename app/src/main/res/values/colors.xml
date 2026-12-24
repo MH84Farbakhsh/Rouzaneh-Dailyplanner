@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="screen_background">#F4F2EE</color>
+    <color name="card_background">#FFFDFA</color>
+    <color name="card_border">#E8E4DE</color>
+
+    <color name="primary">#087E78</color>
+    <color name="primary_dark">#06635F</color>
+    <color name="secondary_container">#E6F4F1</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <color name="text_primary">#172B3A</color>
+    <color name="text_secondary">#75828A</color>
+
+    <color name="success">#138A68</color>
+    <color name="danger">#C23B4A</color>
+</resources>

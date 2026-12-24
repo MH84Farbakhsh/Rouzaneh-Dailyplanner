@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">روزانه</string>
+
+    <string-array name="task_filters">
+        <item>همهٔ فعالیت‌ها</item>
+        <item>در انتظار</item>
+        <item>انجام‌شده</item>
+    </string-array>
+</resources>
